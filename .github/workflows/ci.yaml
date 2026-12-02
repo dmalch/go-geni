@@ -58,4 +58,4 @@ jobs:
           # Pinned, not `latest`: a new golangci-lint release enables new checks
           # by default, so floating turns CI red on an unrelated PR with no code
           # change. Bump deliberately. Matches the terraform-provider-* repos.
-          version: v2.12.2
+          version: v2.15.0
