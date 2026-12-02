@@ -29,9 +29,9 @@ go test -run TestFoo/subtest ./...       # subtest of a table-driven test
 CI (`.github/workflows/ci.yaml`) runs build + test + vet + golangci-lint
 on every push/PR to `main`. Keep the working tree warning-free under the
 enabled linters (`.golangci.yml`: errcheck, staticcheck, unused, unparam,
-godot, modernize, nilnil, …). CI pins golangci-lint **v2.12.2**; without
+godot, modernize, nilnil, …). CI pins golangci-lint **v2.15.0**; without
 a local install, `go run
-github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.12.2 run ./...`
+github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.15.0 run ./...`
 gives the same result. CI does **not** run `test/acceptance/` — those need
 a real OAuth token, which the harness can't mint.
 
